@@ -1,0 +1,14 @@
+{
+  "pawrota": {
+    "ko": "산책당번",
+    "name": "PawRota",
+    "krSupport": "산책, 식사, 물, 놀이를 한 화면에서 확인합니다. 돌봄을 마치면 담당자와 다음 사람에게 전할 메모를 남기세요. 기기에서 반려동물별로 하루 한 번 알림을 예약할 수 있습니다. 기록은 기기에 보관되며 가족 기기에 자동으로 전송되지 않습니다. 한 마리의 일지와 알림은 무료입니다. 구독하면 여러 반려동물의 기록을 나누어 관리하고 최근 7일의 돌봄 인계 내용을 공유할 수 있습니다.",
+    "enSupport": "Keep the last walk, meal, water change and play session in view. Add a caregiver name or note to each entry. Set one daily reminder per pet on this device. The journal stays on the device and does not sync automatically with family members. Your first pet’s log and reminder are free. Subscribe for separate pet profiles and a shareable handoff covering the past seven days."
+  },
+  "entryloom": {
+    "ko": "하루갈피",
+    "name": "EntryLoom",
+    "krSupport": "날짜를 정해 글을 쓰고, 다시 읽을 글에는 갈피를 꽂아 두세요. 한글 단어 중간의 몇 글자만 입력해도 찾을 수 있습니다. 같은 일자의 지난 글을 돌아보거나 기기 인증으로 잠글 수 있습니다. 계정과 자체 클라우드 동기화 없이 기기에 저장됩니다. 글쓰기, 검색, 잠금, 예전 글 읽기는 무료입니다. 한 번 구매하면 전체 글을 날짜순 텍스트 파일로 내보낼 수 있습니다. 내보낸 파일에는 앱 잠금이 적용되지 않습니다.",
+    "enSupport": "Write a dated entry and bookmark a line worth revisiting. Search inside Korean words and English sentences. Revisit writing from the same day of an earlier month. Enable device authentication for the journal. No account or custom cloud sync is required. Write, search, lock and read your history for free. One purchase unlocks a chronological text archive. Your exported file is not protected by the journal lock."
+  }
+}
